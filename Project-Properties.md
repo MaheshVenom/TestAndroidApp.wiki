@@ -10,4 +10,4 @@ Package Name:	                       **com.ideasandinstars.calculatorsapp**
 
 API (Minimum, Target, Compile with):    **Latest**  
 
-Template:	                       **Calculator Activity**  
+Template:	                       **Empty Activity**  
